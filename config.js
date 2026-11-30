@@ -19,7 +19,7 @@ window.LINKTREE_DATA = {
       "icon" : "youtube",
       "id" : "youtube",
       "title" : "YouTube",
-      "url" : "https://www.youtube.com/@gergobodis",
+      "url" : "https://www.youtube.com/@gergobodis28/videos",
       "visible" : true
     },
     {
@@ -79,7 +79,7 @@ window.LINKTREE_DATA = {
       "icon" : "youtube",
       "id" : "youtube",
       "title" : "YouTube",
-      "url" : "https://www.youtube.com/@gergobodis",
+      "url" : "https://www.youtube.com/@gergobodis28/videos",
       "visible" : true
     },
     {
